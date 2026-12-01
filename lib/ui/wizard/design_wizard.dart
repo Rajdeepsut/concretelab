@@ -516,7 +516,7 @@ class _DesignWizardScreenState extends State<DesignWizardScreen> {
               for (final type in MemberType.values)
                 AppSegment(
                   value: type,
-                  label: type.label,
+                  label: type.short,
                   icon: type == MemberType.reinforced
                       ? Icons.grid_4x4_rounded
                       : Icons.crop_square_rounded,
@@ -1504,7 +1504,7 @@ class _ProjectSelector extends StatelessWidget {
                 child: FilledButton.icon(
                   onPressed: onCreate,
                   icon: const Icon(Icons.add_rounded, size: 17),
-                  label: const Text('New project'),
+                  label: const Text('Create'),
                 ),
               ),
             ],

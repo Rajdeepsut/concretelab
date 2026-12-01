@@ -1,0 +1,52 @@
+name: Feature request
+description: Suggest a focused improvement to ConcreteLab.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ConcreteLab intentionally targets the ordinary/standard-grade procedure
+        in IS 10262:2019 and does not yet model SCM replacement, SCC or
+        mass-concrete thermal requirements. Please explain the engineering need
+        and the standard or workflow behind the request.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the site or design workflow, not only the proposed UI.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+    validations:
+      required: true
+
+  - type: textarea
+    id: standard
+    attributes:
+      label: Standard or reference
+      description: Clause, table or publication that supports the requested behaviour, if applicable.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Confirmation
+      options:
+        - label: I searched existing issues and this is not a duplicate.
+          required: true
+        - label: This request is about a design aid, not a request to certify a mix for construction.
+          required: true

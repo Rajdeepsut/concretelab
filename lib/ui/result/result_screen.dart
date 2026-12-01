@@ -371,43 +371,6 @@ class _ResultHero extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const SizedBox(width: 8),
-                    Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 9,
-                        vertical: 5,
-                      ),
-                      decoration: BoxDecoration(
-                        color: statusColor.withValues(alpha: 0.14),
-                        borderRadius: BorderRadius.circular(7),
-                        border: Border.all(
-                          color: statusColor.withValues(alpha: 0.4),
-                        ),
-                      ),
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(
-                            passed
-                                ? Icons.verified_rounded
-                                : Icons.error_outline_rounded,
-                            size: 12,
-                            color: statusColor,
-                          ),
-                          const SizedBox(width: 4),
-                          Text(
-                            passed ? 'CHECKS PASS' : 'REVIEW',
-                            style: TextStyle(
-                              fontFamily: 'IBMPlexMono',
-                              fontSize: 8.5,
-                              fontWeight: FontWeight.w700,
-                              color: statusColor,
-                              letterSpacing: 0.4,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
                   ],
                 ),
                 const SizedBox(height: 18),
@@ -449,11 +412,48 @@ class _ResultHero extends StatelessWidget {
                     ),
                     const SizedBox(width: 12),
                     Text(
-                      'IS 10262:2019',
+                      'IS 10262',
                       style: TextStyle(
                         fontFamily: 'IBMPlexMono',
                         fontSize: 9.5,
                         color: Colors.white.withValues(alpha: 0.55),
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 7,
+                        vertical: 3,
+                      ),
+                      decoration: BoxDecoration(
+                        color: statusColor.withValues(alpha: 0.14),
+                        borderRadius: BorderRadius.circular(6),
+                        border: Border.all(
+                          color: statusColor.withValues(alpha: 0.4),
+                        ),
+                      ),
+                      child: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Icon(
+                            passed
+                                ? Icons.verified_rounded
+                                : Icons.error_outline_rounded,
+                            size: 10,
+                            color: statusColor,
+                          ),
+                          const SizedBox(width: 3),
+                          Text(
+                            passed ? 'CHECKS PASS' : 'REVIEW',
+                            style: TextStyle(
+                              fontFamily: 'IBMPlexMono',
+                              fontSize: 7.5,
+                              fontWeight: FontWeight.w700,
+                              color: statusColor,
+                              letterSpacing: 0.3,
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                     const Spacer(),
@@ -507,17 +507,20 @@ class _HeroMetric extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 3),
-          Text(
-            value,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: const TextStyle(
-              fontFamily: 'IBMPlexMono',
-              fontSize: 17,
-              fontWeight: FontWeight.w600,
-              color: Colors.white,
-              letterSpacing: -0.4,
-              height: 1.1,
+          FittedBox(
+            fit: BoxFit.scaleDown,
+            alignment: Alignment.centerLeft,
+            child: Text(
+              value,
+              maxLines: 1,
+              style: const TextStyle(
+                fontFamily: 'IBMPlexMono',
+                fontSize: 17,
+                fontWeight: FontWeight.w600,
+                color: Colors.white,
+                letterSpacing: -0.4,
+                height: 1.1,
+              ),
             ),
           ),
           Text(
