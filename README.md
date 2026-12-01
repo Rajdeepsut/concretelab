@@ -1,3 +1,5 @@
+hello dev myself rajdeep . pursuing civil engineering i build a open source repo for concrete mix proportion testing and analysis basics 
+
 <div align="center">
   <img src="assets/branding/app_icon.png" width="92" alt="ConcreteLab app icon" />
 
