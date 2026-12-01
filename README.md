@@ -85,7 +85,7 @@ android/         Android host project and launcher/splash resources
 - Android SDK with a recent platform and build tools
 - An Android device or emulator
 
-This repository was developed on Windows without an Android SDK installed, so the Dart code, analyzer, tests and PDF generation are verified, while the first APK build still needs a machine with the Android toolchain.
+The app has been built and verified with Flutter 3.50.1, JDK 17, Android SDK 36, build-tools 36.0.0 and NDK 28.2 on Windows. A release APK is included in `dist/` for testing; it is signed with the debug keystore, so configure a real release keystore before publishing.
 
 ### Run
 
