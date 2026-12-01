@@ -100,7 +100,12 @@ def adaptive_foreground(size: int) -> Image.Image:
     canvas = size * scale
     image = Image.new("RGBA", (canvas, canvas), (0, 0, 0, 0))
     draw = ImageDraw.Draw(image)
-    draw_mark(draw, canvas, canvas * 0.94, offset_y=canvas * 0.048)
+    # Keep the cube inside the 66 dp adaptive-icon safe zone so circular
+    # launcher masks do not clip its corners. The mark's visual centre sits at
+    # 0.4486 of its own size, so offset it to the canvas centre.
+    mark_size = canvas * 0.83
+    offset_y = canvas * 0.5 - 0.4486 * mark_size
+    draw_mark(draw, canvas, mark_size, offset_y=offset_y)
     return image.resize((size, size), Image.LANCZOS)
 
 
