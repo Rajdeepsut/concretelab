@@ -85,7 +85,7 @@ android/         Android host project and launcher/splash resources
 - Android SDK with a recent platform and build tools
 - An Android device or emulator
 
-The app has been built and verified with Flutter 3.50.1, JDK 17, Android SDK 36, build-tools 36.0.0 and NDK 28.2 on Windows. A release APK is included in `dist/` for testing; it is signed with the debug keystore, so configure a real release keystore before publishing.
+The app has been built and verified with Flutter 3.50.1, JDK 17, Android SDK 36, build-tools 36.0.0 and NDK 28.2 on Windows. This delivery includes `dist/ConcreteLab-1.0.0-test.apk`, built in release mode and signed with the debug keystore; configure a real release keystore before publishing.
 
 ### Run
 
