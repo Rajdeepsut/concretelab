@@ -212,7 +212,7 @@ This repository is public for viewing and evaluation only. You may not copy, mod
 
 The bundled **Barlow** and **IBM Plex Mono** fonts remain available under the SIL Open Font License 1.1; their license texts are included in [`assets/fonts/`](assets/fonts/). The app's own source code is not covered by those font licenses.
 
-If you need a license for commercial or organisational use, open a discussion or contact the maintainer through GitHub.
+If you need a license for commercial or organisational use, open an issue or contact the maintainer through GitHub.
 
 ## Acknowledgements
 
